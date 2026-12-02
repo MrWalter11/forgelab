@@ -14,3 +14,10 @@ Prima di preparare nuovi post, controlla qui le ricette e i temi già usati.
 | 7 | 2026-12-21 | Lun | Ricetta | Tuscan Dust | Nostalgic Neg. | db_4391 | SimForge | programmato |
 | 8 | 2026-12-23 | Mer | Consiglio | Spostamento del bilanciamento del bianco | — | — | — | programmato |
 | 9 | 2026-12-25 | Ven | Foto | Tungsten Blues | Eterna | db_2301 | SimForge | programmato |
+
+## Reel (domenica, ore 18:30, da programmare dall'app Instagram con la musica)
+
+| Data | Reel | Ricetta | Foto | Stato |
+|------|------|---------|------|-------|
+| 2026-12-06 | 5 foto estive, prima/dopo | Summer '74 (Nostalgic Neg.) | DSCF2513, 2055, 2526, 2530, 2263 | bozza |
+| 2026-12-13 | Prima/dopo su una foto | Raw Asphalt (Classic Chrome) | DSCF1324 | bozza |

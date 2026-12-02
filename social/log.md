@@ -1,23 +1,25 @@
-# Forge Lab · registro dei post
+# Forge Lab · registro dei contenuti
 
-Stati: `bozza` (preparato, in attesa dell'ok di Walter) · `programmato` (in Meta Business Suite, ore 18:30) · `pubblicato`.
-Prima di preparare nuovi post, controlla qui le ricette e i temi già usati.
+Stati: `bozza` (preparato, in attesa dell'ok di Walter) · `programmato` · `pubblicato`.
+Prima di preparare nuovi contenuti, controlla qui ricette e temi già usati.
 
-| # | Data | Giorno | Tipo | Tema / ricetta | Simulazione | Foto (SimForge) | App | Stato |
-|---|------|--------|------|----------------|-------------|-----------------|-----|-------|
-| 1 | 2026-12-07 | Lun | Ricetta | Raw Asphalt | Classic Chrome | db_1324 | SimForge | programmato |
-| 2 | 2026-12-09 | Mer | App | Presentazione Forge Lab (4 app) | — | — | tutte | programmato |
-| 3 | 2026-12-11 | Ven | Foto | Charcoal | Acros + R | db_4121 | SimForge | programmato |
-| 4 | 2026-12-14 | Lun | Ricetta | Acqua di Salento | Reala Ace | db_2059 | SimForge | programmato |
-| 5 | 2026-12-16 | Mer | Consiglio | Dynamic Range (DR100/200/400) | — | — | — | programmato |
-| 6 | 2026-12-18 | Ven | Foto | Teal Drama | Classic Neg. | db_2323 | SimForge | programmato |
-| 7 | 2026-12-21 | Lun | Ricetta | Tuscan Dust | Nostalgic Neg. | db_4391 | SimForge | programmato |
-| 8 | 2026-12-23 | Mer | Consiglio | Spostamento del bilanciamento del bianco | — | — | — | programmato |
-| 9 | 2026-12-25 | Ven | Foto | Tungsten Blues | Eterna | db_2301 | SimForge | programmato |
+**Ritmo.** Primo mese (4 dicembre 2026 – 1 gennaio 2027): un contenuto ogni 2 giorni alle 18:30, ciclo Reel → Tip → Prima/dopo.
+Dal 3 gennaio 2027: sabato Reel, lunedì Tip, mercoledì Prima/dopo (il ciclo si aggancia senza rompere la griglia).
+Griglia: prima/dopo a sinistra, tip al centro, Reel a destra; allineata dopo ogni prima/dopo.
+Reel: si programmano dall'app Instagram (per la musica). Tip e prima/dopo: da Meta Business Suite.
 
-## Reel (domenica, ore 18:30, da programmare dall'app Instagram con la musica)
+| # | Data | Giorno | Tipo | Tema / ricetta | Simulazione | Foto | Stato |
+|---|------|--------|------|----------------|-------------|------|-------|
+| 1 | 2026-12-04 | Ven | Reel | Summer '74 (5 foto estive) | Nostalgic Neg. | DSCF2513, 2055, 2526, 2530, 2263 | bozza approvata, da programmare |
+| 2 | 2026-12-06 | Dom | Tip | Presentazione Forge Lab (4 app) | — | — | da riprogrammare |
+| 3 | 2026-12-08 | Mar | Prima/dopo | Acqua di Salento | Reala Ace | DSCF2059 | da riprogrammare |
+| 4 | 2026-12-10 | Gio | Reel | Raw Asphalt | Classic Chrome | DSCF1324 | bozza approvata, da programmare |
+| 5 | 2026-12-12 | Sab | Tip | Dynamic Range (DR100/200/400) | — | — | da riprogrammare |
+| 6 | 2026-12-14 | Lun | Prima/dopo | Teal Drama | Classic Neg. | DSCF2323 | da riprogrammare |
+| 7 | 2026-12-16 | Mer | Reel | Tungsten Blues | Eterna | DSCF2301 | bozza |
+| 8 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | da riprogrammare |
+| 9 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | da riprogrammare |
 
-| Data | Reel | Ricetta | Foto | Stato |
-|------|------|---------|------|-------|
-| 2026-12-06 | 5 foto estive, prima/dopo | Summer '74 (Nostalgic Neg.) | DSCF2513, 2055, 2526, 2530, 2263 | bozza |
-| 2026-12-13 | Prima/dopo su una foto | Raw Asphalt (Classic Chrome) | DSCF1324 | bozza |
+Prossimi slot: 22 Reel · 24 Tip · 26 Prima/dopo · 28 Reel · 30 Tip · 1 gen Prima/dopo · 3 gen (sab) Reel.
+
+**Riserva (pronti, non in calendario):** Charcoal (Acros + R, DSCF4121) come prima/dopo; carosello Raw Asphalt (sostituito dal Reel).

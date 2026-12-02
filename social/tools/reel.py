@@ -1,7 +1,7 @@
 import sys, os, subprocess, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
-OUT = '/home/claude/work/reel'
+OUT = os.environ.get('REEL_OUT', '/home/claude/work/reel')
 MONT = '/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf'
 INTER_B = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
 INTER_SB = '/usr/share/fonts/opentype/inter/Inter-SemiBold.otf'
@@ -12,8 +12,11 @@ def inter(sz, bold=True): return ImageFont.truetype(INTER_B if bold else INTER_S
 def ease(t): t=max(0,min(1,t)); return t*t*(3-2*t)
 def ease_out(t): t=max(0,min(1,t)); return 1-(1-t)**3
 
-before = Image.open('/home/claude/work/www_hr/photos/db_1324.jpg').convert('RGB')
-after = Image.open('/home/claude/work/render_hr/1324.png').convert('RGB')
+PH = os.environ.get('REEL_PHOTO', '1324')
+before = Image.open(f'/home/claude/work/www_hr/photos/db_{PH}.jpg').convert('RGB')
+after = Image.open(f'/home/claude/work/render_hr/{PH}.png').convert('RGB')
+TITLE = os.environ.get('REEL_TITLE', 'RAW ASPHALT')
+SUB = os.environ.get('REEL_SUB', 'FUJIFILM RECIPE · STREET')
 # 9:16 crop from 1600x2400: full height, width 1350, centred
 def frame_of(img, zoom, cx=0.5, cy=0.5):
     sw, sh = img.size
@@ -26,7 +29,10 @@ def grad(top=True, h=700, a=200):
     g = Image.new('L', (1, h))
     for y in range(h): g.putpixel((0, y), int(a * (1 - y / h) ** 1.6) if top else int(a * (y / h) ** 1.6))
     g = g.resize((W, h)); lay = Image.new('RGBA', (W, h), (0, 0, 0, 0)); lay.putalpha(g); return lay
+DY = int(os.environ.get('REEL_DY', '0'))
 GT, GB = grad(True, 760, 210), grad(True, 1000, 235)
+if DY:
+    _b = grad(False, 1200, 235); GT = Image.new('RGBA', (W, H), (0,0,0,0)); GT.alpha_composite(_b, (0, H-1200)); GB = GT
 
 def text_c(d, y, s, font, fill, anchor='mt', x=W//2): d.text((x, y), s, font=font, fill=fill, anchor=anchor)
 def pill(im, x, y, s, fg, font, anchor='center', pad=(26, 14), bg=(17,17,17,215)):
@@ -43,6 +49,8 @@ def pill(im, x, y, s, fg, font, anchor='center', pad=(26, 14), bg=(17,17,17,215)
 def scaled_text(im, y, s, font_size, fill, scale=1.0, alpha=255, shadow=0):
     f = mont(font_size); d = ImageDraw.Draw(im)
     bb = d.textbbox((0,0), s, font=f); tw, th = bb[2]-bb[0], bb[3]-bb[1]
+    while tw > 940 and font_size > 40:
+        font_size -= 4; f = mont(font_size); bb = d.textbbox((0,0), s, font=f); tw, th = bb[2]-bb[0], bb[3]-bb[1]
     lay = Image.new('RGBA', (tw+40, th+40), (0,0,0,0))
     if shadow:
         sh = Image.new('RGBA', lay.size, (0,0,0,0)); ImageDraw.Draw(sh).text((20-bb[0], 23-bb[1]), s, font=f, fill=(0,0,0,int(shadow*alpha/255)))
@@ -56,16 +64,16 @@ def tot_zoom(t_global): return 1.0 + 0.07 * (t_global / 8.0)  # slow push across
 # ---------- scenes ----------
 def s1(f):  # hook 0-1.3s, 39f
     t = f / FPS; im = frame_of(before, tot_zoom(t)).convert('RGBA'); im.alpha_composite(GT)
-    a1 = ease_out(f / 6); scaled_text(im, 330, 'Same photo.', 104, TX, 0.92 + 0.08*a1, int(255*a1))
+    a1 = ease_out(f / 6); scaled_text(im, 330+DY, 'Same photo.', 104, TX, 0.92 + 0.08*a1, int(255*a1))
     if f >= 12:
-        k = (f - 12) / 7; sc = 1.35 - 0.35*ease_out(k); scaled_text(im, 460, 'One recipe.', 104, OR, sc, int(255*min(1, k*1.6)))
+        k = (f - 12) / 7; sc = 1.35 - 0.35*ease_out(k); scaled_text(im, 460+DY, 'One recipe.', 104, OR, sc, int(255*min(1, k*1.6)))
     return im
 N1 = 39
 def s2(f):  # flips 1.3-2.5s, 36f: before/after every 6f
     t = (N1 + f) / FPS; is_after = (f // 6) % 2 == 1
     im = frame_of(after if is_after else before, tot_zoom(t)).convert('RGBA'); im.alpha_composite(GT)
-    scaled_text(im, 330, 'Same photo.', 104, TX); scaled_text(im, 460, 'One recipe.', 104, OR)
-    pill(im, W//2, 580, 'AFTER' if is_after else 'BEFORE', OR if is_after else TX, inter(40))
+    scaled_text(im, 330+DY, 'Same photo.', 104, TX); scaled_text(im, 460+DY, 'One recipe.', 104, OR)
+    pill(im, W//2, 580+DY, 'AFTER' if is_after else 'BEFORE', OR if is_after else TX, inter(40))
     if f % 6 == 0:  # flash on the cut
         fl = Image.new('RGBA', (W, H), (255,255,255,60)); im.alpha_composite(fl)
     return im
@@ -84,19 +92,19 @@ def s3(f):  # wipe 2.5-4.7s, 66f
         d.rectangle((x-3, 0, x+3, H), fill=OR)
         d.ellipse((x-34, H//2-34, x+34, H//2+34), fill=OR); d.polygon([(x-18,H//2),(x-6,H//2-12),(x-6,H//2+12)], fill=BG); d.polygon([(x+18,H//2),(x+6,H//2-12),(x+6,H//2+12)], fill=BG)
     im.alpha_composite(GT)
-    scaled_text(im, 330, 'Same photo.', 104, TX); scaled_text(im, 460, 'One recipe.', 104, OR)
-    if x > 260: pill(im, max(110, x - 30), 580, 'AFTER', OR, inter(40), anchor='right')
-    if x < W - 260: pill(im, min(W - 110, x + 30), 580, 'BEFORE', TX, inter(40), anchor='left')
+    scaled_text(im, 330+DY, 'Same photo.', 104, TX); scaled_text(im, 460+DY, 'One recipe.', 104, OR)
+    if x > 260: pill(im, max(110, x - 30), 580+DY, 'AFTER', OR, inter(40), anchor='right')
+    if x < W - 260: pill(im, min(W - 110, x + 30), 580+DY, 'BEFORE', TX, inter(40), anchor='left')
     return im
 N3 = 66
-CHIPS = ['Classic Chrome', 'DR200', 'Shadow +3', 'Clarity +3', 'Grain Strong', 'WB Auto R+1 B−3']
+CHIPS = os.environ.get('REEL_CHIPS', 'Classic Chrome|DR200|Shadow +3|Clarity +3|Grain Strong|WB Auto R+1 B−3').split('|')
 def s4(f):  # recipe reveal 4.7-8.0s, 99f
     t = (N1 + N2 + N3 + f) / FPS
     im = frame_of(after, tot_zoom(t)).convert('RGBA'); im.alpha_composite(GB, (0, 0))
-    k = ease_out(f / 9); scaled_text(im, 340, 'RAW ASPHALT', 118, TX, 1.45 - 0.45*k, int(255*min(1, f/5)))
+    k = ease_out(f / 9); scaled_text(im, 340+DY, TITLE, 118, TX, 1.45 - 0.45*k, int(255*min(1, f/5)))
     if f >= 8:
         a = ease_out((f-8)/8); d = ImageDraw.Draw(im); fnt = inter(34)
-        d.text((W//2, 425), 'FUJIFILM RECIPE · STREET', font=fnt, fill=OR+(int(255*a),), anchor='mt')
+        d.text((W//2, 425+DY), SUB, font=fnt, fill=OR+(int(255*a),), anchor='mt')
     # chips in 2 rows, staggered
     rows = [CHIPS[:3], CHIPS[3:]]; fnt = inter(36)
     for r, row in enumerate(rows):
@@ -108,7 +116,7 @@ def s4(f):  # recipe reveal 4.7-8.0s, 99f
             idx = r*3 + i; st = 16 + idx*5
             if f >= st:
                 a = ease_out((f-st)/7); dy = int(30*(1-a))
-                pill(im, x, 500 + r*96 + dy, s, TX, fnt, anchor='left', pad=(24, 14), bg=(17,17,17,int(225*a)))
+                pill(im, x, 500 + DY + r*96 + dy, s, TX, fnt, anchor='left', pad=(24, 14), bg=(17,17,17,int(225*a)))
             x += widths[i] + 18
     return im
 N4 = 99
@@ -156,4 +164,4 @@ if __name__ == '__main__':
         subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',f'{OUT}/list.txt','-c','copy',f'{OUT}/v.tmp.mp4'], check=True)
         # silent AAC track so Instagram/Business Suite accept it cleanly
         subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'{OUT}/v.tmp.mp4','-f','lavfi','-i','anullsrc=r=44100:cl=stereo','-shortest','-c:v','copy','-c:a','aac','-b:a','128k','-movflags','+faststart',f'{OUT}/reel.tmp.mp4'], check=True)
-        os.replace(f'{OUT}/reel.tmp.mp4', f'{OUT}/forgelab-reel-raw-asphalt.mp4')
+        os.replace(f'{OUT}/reel.tmp.mp4', f"{OUT}/{os.environ.get('REEL_NAME', 'forgelab-reel-raw-asphalt')}.mp4")

@@ -24,7 +24,7 @@ Recipe free in SimForge, link in bio.
 
 Forge Lab is where I put the apps I build for my own photography: SimForge for film recipes, Forge Studio for editing, Forge Carousel for Instagram carousels, ConnectMe to get photos off the camera. Swipe to meet them.
 
-Here: a recipe every Monday, a tip on Wednesday, a photo on Friday. All shot by me.
+Here: recipes with before/after, tips and reels, all shot by me.
 Want to try the SimForge beta? Send a DM.
 
 🇮🇹 Forge Lab: le app che creo per la mia fotografia. Ricette, consigli e foto, tre volte a settimana.
@@ -51,7 +51,7 @@ Recipe free in SimForge, link in bio.
 🇮🇹 Reala Ace per il mare a mezzogiorno: turchese pulito e roccia chiara.
 
 {H_REC} #realaace #seascape"""),
- dict(date="2026-12-16", day="Mer", time="18:30", slug="consiglio-dynamic-range", kind="text", brand="More tips every Wednesday.",
+ dict(date="2026-12-16", day="Mer", time="18:30", slug="consiglio-dynamic-range", kind="text", brand="More tips every week.",
   slides=[
    dict(cover=True, eyb="Tip · Dynamic Range", h="DR100, DR200,<br><b>DR400.</b>", p="What the setting really does, and when to use it."),
    dict(h="What it does", p="With <b>DR200</b> the camera exposes <b>1 stop darker</b>, with <b>DR400 2 stops</b>. Then it lifts the midtones back in the JPEG.", li=["Bright skies and white walls keep their detail","The photo looks normally exposed","It works on JPEGs and in-camera recipes"]),
@@ -89,7 +89,7 @@ Recipe free in SimForge, link in bio.
 🇮🇹 Nostalgic Neg. caldo per colline, borghi e luce del tardo pomeriggio.
 
 {H_REC} #nostalgicneg #goldenhour"""),
- dict(date="2026-12-23", day="Mer", time="18:30", slug="consiglio-wb-shift", kind="text", brand="More tips every Wednesday.",
+ dict(date="2026-12-23", day="Mer", time="18:30", slug="consiglio-wb-shift", kind="text", brand="More tips every week.",
   slides=[
    dict(cover=True, eyb="Tip · White Balance", h="WB shift: the<br><b>secret ingredient.</b>", p="Two small numbers that make most recipes work."),
    dict(h="What it is", p="On top of the white balance mode you can move the colour on two axes, from <b>−9 to +9</b>.", li=["<b>R</b>: + towards red, − towards cyan","<b>B</b>: + towards blue, − towards yellow"]),
@@ -116,5 +116,14 @@ Merry Christmas from Forge Lab.
 
 {H_REC} #nightphotography #eterna"""),
 ]
+# Calendario del primo mese: ogni 2 giorni, ciclo Reel -> Tip -> Prima/dopo (i Reel si programmano dall'app Instagram)
+NEW = {"ecco-forge-lab": ("2026-12-06", "Dom"), "ricetta-acqua-di-salento": ("2026-12-08", "Mar"),
+       "consiglio-dynamic-range": ("2026-12-12", "Sab"), "foto-teal-drama": ("2026-12-14", "Lun"),
+       "consiglio-wb-shift": ("2026-12-18", "Ven"), "ricetta-tuscan-dust": ("2026-12-20", "Dom")}
+reserve = [p for p in posts if p["slug"] not in NEW]   # Raw Asphalt, Charcoal, Tungsten Blues: diventati Reel o rinviati
+posts = [p for p in posts if p["slug"] in NEW]
+for p in posts: p["date"], p["day"] = NEW[p["slug"]]
+posts.sort(key=lambda p: p["date"])
+json.dump(reserve, open('/home/claude/work/posts_riserva.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(posts, open('/home/claude/work/posts.json', 'w'), ensure_ascii=False, indent=1)
 print(len(posts))

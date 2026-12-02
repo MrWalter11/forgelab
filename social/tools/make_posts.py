@@ -59,7 +59,7 @@ with sync_playwright() as pw:
     for n, p in enumerate(posts, 1):
         d = f'{OUT}/{n:02d}-{p["date"]}-{p["slug"]}'; os.makedirs(d)
         slides = recipe_slides(p) if p['kind'] in ('recipe', 'photo') else text_slides(p)
-        slides.append(brand_slide(p.get('brand', 'A recipe on Monday, a tip on Wednesday,<br>a photo on Friday.')))
+        slides.append(brand_slide(p.get('brand', 'Recipes, tips and reels,<br>every week.')))
         for k, html in enumerate(slides, 1):
             f = f'{TMP}/s.html'; open(f, 'w').write(html)
             pg.goto('file://' + f); pg.wait_for_timeout(250)

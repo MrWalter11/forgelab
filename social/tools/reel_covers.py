@@ -8,7 +8,7 @@ def up(src, w, h, name):
     p = f'/home/claude/work/tmp/{name}.png'; im.crop((l, t, l+w, t+h)).save(p); return 'file://' + p
 items = [('summer-74', '/home/claude/work/render_summer/2263.png', "Summer '74", "Nostalgic Neg. · Summer"),
          ('raw-asphalt', '/home/claude/work/render_hr/1324.png', 'Raw Asphalt', 'Classic Chrome · Street'),
-         ('tungsten-blues', '/home/claude/work/render_hr/2301.png', 'Tungsten Blues', 'Eterna · Night')]
+         ('tungsten-blues', '/home/claude/work/render_hr/4286.png', 'Tungsten Blues', 'Eterna · Night')]
 with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path='/usr/bin/google-chrome'); pg = b.new_page(viewport={'width':1080,'height':1350})
     for key, src, name, tag in items:

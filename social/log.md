@@ -16,7 +16,7 @@ Reel: si programmano dall'app Instagram (per la musica). Tip e prima/dopo: da Me
 | 4 | 2026-12-10 | Gio | Reel | Raw Asphalt | Classic Chrome | DSCF1324 | bozza approvata, da programmare |
 | 5 | 2026-12-12 | Sab | Tip | Dynamic Range (DR100/200/400) | — | — | da riprogrammare |
 | 6 | 2026-12-14 | Lun | Prima/dopo | Teal Drama | Classic Neg. | DSCF2323 | da riprogrammare |
-| 7 | 2026-12-16 | Mer | Reel | Tungsten Blues | Eterna | DSCF2301 | bozza |
+| 7 | 2026-12-16 | Mer | Reel | Tungsten Blues | Eterna | DSCF4286 (fontana del Nettuno) | bozza |
 | 8 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | da riprogrammare |
 | 9 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | da riprogrammare |
 

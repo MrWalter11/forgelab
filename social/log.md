@@ -11,14 +11,14 @@ Reel: si programmano dall'app Instagram (per la musica). Tip e prima/dopo: da Me
 | # | Data | Giorno | Tipo | Tema / ricetta | Simulazione | Foto | Stato |
 |---|------|--------|------|----------------|-------------|------|-------|
 | 1 | 2026-12-04 | Ven | Reel | Summer '74 (5 foto estive) | Nostalgic Neg. | DSCF2513, 2055, 2526, 2530, 2263 | bozza approvata, da programmare |
-| 2 | 2026-12-06 | Dom | Tip | Presentazione Forge Lab (4 app) | — | — | da riprogrammare |
-| 3 | 2026-12-08 | Mar | Prima/dopo | Acqua di Salento | Reala Ace | DSCF2059 | da riprogrammare |
+| 2 | 2026-12-06 | Dom | Tip | Presentazione Forge Lab (4 app) | — | — | programmato (Business Suite, 18:30) |
+| 3 | 2026-12-08 | Mar | Prima/dopo | Acqua di Salento | Reala Ace | DSCF2059 | programmato (Business Suite, 18:30) |
 | 4 | 2026-12-10 | Gio | Reel | Raw Asphalt | Classic Chrome | DSCF1324 | bozza approvata, da programmare |
-| 5 | 2026-12-12 | Sab | Tip | Dynamic Range (DR100/200/400) | — | — | da riprogrammare |
-| 6 | 2026-12-14 | Lun | Prima/dopo | Teal Drama | Classic Neg. | DSCF2323 | da riprogrammare |
+| 5 | 2026-12-12 | Sab | Tip | Dynamic Range (DR100/200/400) | — | — | programmato (Business Suite, 18:30) |
+| 6 | 2026-12-14 | Lun | Prima/dopo | Teal Drama | Classic Neg. | DSCF2323 | programmato (Business Suite, 18:30) |
 | 7 | 2026-12-16 | Mer | Reel | Tungsten Blues | Eterna | DSCF4286 (fontana del Nettuno) | bozza |
-| 8 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | da riprogrammare |
-| 9 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | da riprogrammare |
+| 8 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | programmato (Business Suite, 18:30) |
+| 9 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | programmato (Business Suite, 18:30) |
 
 Prossimi slot: 22 Reel · 24 Tip · 26 Prima/dopo · 28 Reel · 30 Tip · 1 gen Prima/dopo · 3 gen (sab) Reel.
 

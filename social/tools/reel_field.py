@@ -59,12 +59,12 @@ def build_segments():
     global SEGS
     SEGS = [
         ('1 · SHOOT', 'Take the photo', clip(15.0, 6.0, 5.0)),      # fotocamera in SimForge -> Usa foto
-        ('2 · TUNE', 'Dial it in live', clip(22.0, 30.5, 9.0)),     # cursori, Chrome, WB, DR
+        ('2 · TUNE', 'Dial it in live', clip(22.0, 30.5, 7.5)),     # cursori, Chrome, WB, DR
         ('3 · SAVE', 'Saved as "Roma"', clip(63.9, 1.4, 1.0)),       # "Ricetta Roma salvata"
     ]
 
 CHIPS = ['Classic Neg.', 'DR200', 'WB Auto R+3 B−2', 'Shadow +1.5', 'Color +2', 'FX Blue Strong']
-N5 = 66
+N5 = 78
 def s5(f):  # tendina prima -> dopo e ricetta
     B = frame_of(before, 1.03).convert('RGBA'); A = frame_of(after, 1.03).convert('RGBA')
     p = ease((f - 2) / 24); x = int(p * W); im = B.copy()
@@ -86,7 +86,7 @@ def s5(f):  # tendina prima -> dopo e ricetta
     return im
 
 LOGO = R.LOGO
-N6 = 48
+N6 = 54
 LAST = None
 def end_card(f):
     im = Image.new('RGBA', (W, H), BG + (255,)); d = ImageDraw.Draw(im)

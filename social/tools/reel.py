@@ -69,6 +69,15 @@ def s1(f):  # hook 0-1.3s, 39f
         k = (f - 12) / 7; sc = 1.35 - 0.35*ease_out(k); scaled_text(im, 460+DY, 'One recipe.', 104, OR, sc, int(255*min(1, k*1.6)))
     return im
 N1 = 39
+V2 = os.environ.get('REEL_V2') == '1'
+def s1v2(f):  # aggancio v2 0-1.4s, 42f: si parte dal DOPO, scambi ogni 7f, testo subito visibile
+    t = f / FPS; is_after = (f // 7) % 2 == 0
+    im = frame_of(after if is_after else before, tot_zoom(t)).convert('RGBA'); im.alpha_composite(GT)
+    scaled_text(im, 330+DY, 'Same photo.', 104, TX, 1.0, 255, shadow=170); scaled_text(im, 460+DY, 'One recipe.', 104, OR, 1.0, 255, shadow=170)
+    pill(im, W//2, 580+DY, 'AFTER' if is_after else 'BEFORE', OR if is_after else TX, inter(40))
+    if f % 7 == 0 and f > 0: im.alpha_composite(Image.new('RGBA', (W, H), (255,255,255,60)))
+    return im
+N1V2 = 42
 def s2(f):  # flips 1.3-2.5s, 36f: before/after every 6f
     t = (N1 + f) / FPS; is_after = (f // 6) % 2 == 1
     im = frame_of(after if is_after else before, tot_zoom(t)).convert('RGBA'); im.alpha_composite(GT)
@@ -129,6 +138,8 @@ def end_card(f):
     lg = LOGO.copy(); lg.putalpha(lg.getchannel('A').point(lambda v: int(v*a)))
     im.alpha_composite(lg, (W//2 - lg.width//2, 640 + int(20*(1-a))))
     d = ImageDraw.Draw(im)
+    if V2:
+        a0 = ease_out(f / 8); d.text((W//2, 470), 'Save this recipe.', font=mont(84), fill=TX+(int(255*a0),), anchor='mt')
     if f >= 14:
         b = ease_out((f-14)/8)
         d.text((W//2, 1060), 'Recipe free in SimForge', font=mont(64), fill=TX+(int(255*b),), anchor='mt')
@@ -142,7 +153,7 @@ def s5(f):  # end 8.0-10.0s, 60f, crossfade from last s4 frame in first 8f
     return card
 N5 = 60
 
-SCENES = [(s1, N1), (s2, N2), (s3, N3), (s4, N4), (s5, N5)]
+SCENES = [(s1v2, N1V2), (s3, 72), (s4, 108), (s5, 66)] if V2 else [(s1, N1), (s2, N2), (s3, N3), (s4, N4), (s5, N5)]
 def encode(i, fn, n):
     global LAST
     tmp = f'{OUT}/s{i}.tmp.mp4'; dst = f'{OUT}/s{i}.mp4'

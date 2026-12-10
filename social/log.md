@@ -21,8 +21,9 @@ Hashtag: massimo 5 per post e Reel (limite di Instagram da dicembre 2025).
 | 7 | 2026-12-16 | Mer | Reel | Tungsten Blues | Eterna | DSCF4286 (fontana del Nettuno) | v2 con nuovo aggancio (8/12): rifare la bozza IG, pubblicare a mano alle 18:30; promemoria 18:15 |
 | 8 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | programmato (Business Suite, 18:30) |
 | 9 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | programmato (Business Suite, 18:30) |
+| 10 | 2026-12-22 | Mar | Reel | Sunlit Noir (3 foto B&N + clip della fotocamera sul campo; ricetta di Walter, nuova) | Monochrome | 3 JPEG di Walter (IMG_9209-9211) + video IMG_9202 | bozza (11,1 s, reel_bts.py; in attesa dell'ok di Walter) |
 
-Prossimi slot: 22 Reel · 24 Tip · 26 Prima/dopo · 28 Reel · 30 Tip · 1 gen Prima/dopo · 3 gen (sab) Reel.
+Prossimi slot: 24 Tip · 26 Prima/dopo · 28 Reel · 30 Tip · 1 gen Prima/dopo · 3 gen (sab) Reel.
 
 **Riserva (pronti, non in calendario):** Charcoal (Acros + R, DSCF4121) come prima/dopo; carosello Raw Asphalt (sostituito dal Reel).
 

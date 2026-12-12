@@ -12,7 +12,7 @@ Hashtag: massimo 5 per post e Reel (limite di Instagram da dicembre 2025).
 
 | # | Data | Giorno | Tipo | Tema / ricetta | Simulazione | Foto | Stato |
 |---|------|--------|------|----------------|-------------|------|-------|
-| 1 | 2026-12-04 | Ven | Reel | Summer '74 (5 foto estive) | Nostalgic Neg. | DSCF2513, 2055, 2526, 2530, 2263 | v2 con nuovo aggancio (8/12): rifare la bozza IG, pubblicare a mano alle 18:30; promemoria 18:15 |
+| 1 | 2026-12-04 | Ven | Reel | Summer '74 (5 foto estive) | Nostalgic Neg. | DSCF2513, 2055, 2526, 2530, 2263 | pubblicato (493 visualizzazioni, salti 75,9%) |
 | 2 | 2026-12-06 | Dom | Tip | Presentazione Forge Lab (4 app) | — | — | programmato (Business Suite, 18:30) |
 | 3 | 2026-12-08 | Mar | Prima/dopo | Acqua di Salento | Reala Ace | DSCF2059 | programmato (Business Suite, 18:30) |
 | 4 | 2026-12-10 | Gio | Reel | Raw Asphalt | Classic Chrome | DSCF1324 | v2 con nuovo aggancio (8/12): rifare la bozza IG, pubblicare a mano alle 18:30; promemoria 18:15 |

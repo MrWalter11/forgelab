@@ -28,6 +28,7 @@ Prossimi slot: 22 Reel · 24 Tip · 26 Prima/dopo · 28 Reel · 30 Tip · 1 gen 
 
 
 ## Note (12 dicembre 2026)
+- Calendario Reel: 13 Sunlit Noir (v2, reel_split2.py: clip X-T5 e X100VI in B&N + 4 foto), 15 Roma (reel_field.py), 17 Tungsten Blues. Tutti alle 18:30, promemoria 18:15.
 - Raw Asphalt v2: 236 visualizzazioni, 64% non follower, salti 76,8% (nessun miglioramento), visione media 3 s, like e commenti sopra la media. Ipotesi: i Reel di sole foto ferme vengono scartati; servono riprese vere (fotocamera, luogo, mani).
 - Decisione di Walter: per ora solo Reel, niente caroselli. Caroselli del 14, 18 e 20 dicembre cancellati da Business Suite e dal calendario.
 - Promozione a pagamento rimandata: prima servono Reel con percentuale di salti più bassa.

@@ -13,18 +13,20 @@ Hashtag: massimo 5 per post e Reel (limite di Instagram da dicembre 2025).
 | # | Data | Giorno | Tipo | Tema / ricetta | Simulazione | Foto | Stato |
 |---|------|--------|------|----------------|-------------|------|-------|
 | 1 | 2026-12-04 | Ven | Reel | Summer '74 (5 foto estive) | Nostalgic Neg. | DSCF2513, 2055, 2526, 2530, 2263 | pubblicato (493 visualizzazioni, salti 75,9%) |
-| 2 | 2026-12-06 | Dom | Tip | Presentazione Forge Lab (4 app) | — | — | programmato (Business Suite, 18:30) |
-| 3 | 2026-12-08 | Mar | Prima/dopo | Acqua di Salento | Reala Ace | DSCF2059 | programmato (Business Suite, 18:30) |
-| 4 | 2026-12-10 | Gio | Reel | Raw Asphalt | Classic Chrome | DSCF1324 | v2 con nuovo aggancio (8/12): rifare la bozza IG, pubblicare a mano alle 18:30; promemoria 18:15 |
-| 5 | 2026-12-12 | Sab | Tip | Dynamic Range (DR100/200/400) | — | — | programmato (Business Suite, 18:30) |
-| 6 | 2026-12-14 | Lun | Prima/dopo | Teal Drama | Classic Neg. | DSCF2323 | annullato (12/12: si passa ai soli Reel) |
-| 7 | 2026-12-16 | Mer | Reel | Tungsten Blues | Eterna | DSCF4286 (fontana del Nettuno) | v2 con nuovo aggancio (8/12): rifare la bozza IG, pubblicare a mano alle 18:30; promemoria 18:15 |
-| 8 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | annullato (12/12: si passa ai soli Reel) |
-| 9 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | annullato (12/12: si passa ai soli Reel) |
+| 2 | 2026-12-06 | Dom | Tip | Presentazione Forge Lab (4 app) | — | — | pubblicato (carosello "Ecco Forge Lab") |
+| 3 | 2026-12-08 | Mar | Prima/dopo | Acqua di Salento | Reala Ace | DSCF2059 | pubblicato (carosello) |
+| 4 | 2026-12-10 | Gio | Reel | Raw Asphalt | Classic Chrome | DSCF1324 | pubblicato, v2 (236 visualizzazioni, 64% non follower, salti 76,8%) |
+| 5 | 2026-12-12 | Sab | Tip | Dynamic Range (DR100/200/400) | — | — | pubblicato (carosello) |
+| 6 | 2026-12-13 | Dom | Reel | Sunlit Noir | Monochrome (ricetta B&N di Walter) | clip X-T5 e X100VI + 4 foto (reel_split2.py) | pubblicato, v2 (insight da leggere: salti, obiettivo < 70%) |
+| 7 | 2026-12-14 | Lun | Prima/dopo | Teal Drama | Classic Neg. | DSCF2323 | annullato (12/12: si passa ai soli Reel) |
+| 8 | 2026-12-15 | Mar | Reel | Roma "SimForge sul campo" | — | San Pietro, registrazione schermo (reel_field.py) | in calendario: pubblicare a mano alle 18:30; promemoria 18:15 |
+| 9 | 2026-12-17 | Gio | Reel | Tungsten Blues | Eterna | DSCF4286 (fontana del Nettuno) | in calendario, v2: rifare la bozza IG, pubblicare a mano alle 18:30; promemoria 18:15 |
+| 10 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | annullato (12/12: si passa ai soli Reel) |
+| 11 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | annullato (12/12: si passa ai soli Reel) |
 
-Prossimi slot: 22 Reel · 24 Tip · 26 Prima/dopo · 28 Reel · 30 Tip · 1 gen Prima/dopo · 3 gen (sab) Reel.
+Dopo il 17/12: calendario da decidere, solo Reel (un'uscita ogni 2 giorni alle 18:30).
 
-**Riserva (pronti, non in calendario):** Charcoal (Acros + R, DSCF4121) come prima/dopo; carosello Raw Asphalt (sostituito dal Reel); Reel Sunlit Noir (ricetta B&N di Walter, Monochrome; clip della fotocamera + 3 foto, reel_split.py): solo materiale, nessuna data.
+**Riserva (già renderizzati, non in calendario):** Charcoal (Acros + R, DSCF4121), Teal Drama (Classic Neg., DSCF2323), Tuscan Dust (Nostalgic Neg., DSCF4391); carosello Raw Asphalt (sostituito dal Reel).
 
 
 ## Note (12 dicembre 2026)

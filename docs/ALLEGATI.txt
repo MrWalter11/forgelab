@@ -1,0 +1,41 @@
+Forge Lab · allegati e backup (15/12/2026)
+
+Backup sul PC: C:\Users\walte\Desktop\backup app\Forge Lab backup
+
+1) ForgeLab-Backup-1-Repo-e-documenti.zip: repository completo (git bundle), STATO.md, docs, registro, istruzioni del Progetto, copia della skill.
+2) ForgeLab-Backup-2-Contenuti.zip: tutto il materiale pronto o pubblicato: cartella primo-mese (caroselli, Reel v1, copertine, didascalie), Reel v2 di Raw Asphalt e Tungsten Blues, Reel di Roma con le 3 copertine, Sunlit Noir v2, i primi 9 caroselli superati, schema della griglia.
+3) ForgeLab-Backup-3-Materiale-di-lavoro.zip: render ad alta risoluzione delle ricette sulle foto di Walter (render_hr, render_summer, render_tung), ritagli degli originali (www_hr), foto e render di Roma, clip di Sunlit Noir già in bianco e nero.
+4) ForgeLab-Backup-4-Allegati.zip: allegati di Walter nella chat Forge Lab, rinominati con data e contenuto:
+   - 2026-12-02_screenshot-a.png
+   - 2026-12-02_screenshot-b.png
+   - 2026-12-02_screenshot-c.png
+   - 2026-12-02_screenshot-github-pages-dns.png
+   - 2026-12-03_instagram-nuovo-reel-senza-programma.png
+   - 2026-12-03_instagram-reel-altre-opzioni-1.png
+   - 2026-12-03_instagram-reel-altre-opzioni-2.png
+   - 2026-12-04_dashboard-0-visualizzazioni.png
+   - 2026-12-06_insight-summer74-azioni.png
+   - 2026-12-06_insight-summer74-interazione.png
+   - 2026-12-06_insight-summer74-panoramica-a.png
+   - 2026-12-06_insight-summer74-panoramica-b.png
+   - 2026-12-06_insight-summer74-pubblico.png
+   - 2026-12-06_insight-summer74-riepilogo.png
+   - 2026-12-07_registrazione-schermo-simforge-roma.mp4
+   - 2026-12-12_clip-x100vi-IMG_9200.mov
+   - 2026-12-12_clip-xt5-IMG_9202.mov
+   - 2026-12-12_insight-raw-asphalt-fattori.png
+   - 2026-12-12_insight-raw-asphalt-interazione.png
+   - 2026-12-12_insight-raw-asphalt-pubblico.png
+   - 2026-12-12_insight-raw-asphalt-riepilogo.png
+   - 2026-12-12_sunlit-noir_donna-IMG_9211.jpg
+   - 2026-12-12_sunlit-noir_silhouette-DSCF4751.jpg
+   - 2026-12-12_sunlit-noir_vecchio-pali-IMG_9209.jpg
+   - 2026-12-12_sunlit-noir_vecchio-seduto-IMG_9210.jpg
+
+Non inclusi: i 5 zip con le 96 foto originali (DSCF1663.zip, DSCF2002.zip, DSCF3673.zip, DSCF3996.zip, DSCF4544.zip, circa 2 GB, caricati il 2/12). Sono gli originali di Walter e restano nel suo archivio fotografico.
+
+Controllo (SHA-256, primi 16 caratteri):
+   ForgeLab-Backup-2-Contenuti.zip  59426591 byte  fb4443533d43cad5
+   ForgeLab-Backup-3-Materiale-di-lavoro.zip  226171901 byte  5c189fe460bf2118
+   ForgeLab-Backup-4-Allegati.zip  99363225 byte  44169c04520b89ab
+   (lo zip 1 contiene questo file, quindi il suo codice non è elencato qui)

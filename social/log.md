@@ -17,9 +17,9 @@ Hashtag: massimo 5 per post e Reel (limite di Instagram da dicembre 2025).
 | 3 | 2026-12-08 | Mar | Prima/dopo | Acqua di Salento | Reala Ace | DSCF2059 | pubblicato (carosello) |
 | 4 | 2026-12-10 | Gio | Reel | Raw Asphalt | Classic Chrome | DSCF1324 | pubblicato, v2 (236 visualizzazioni, 64% non follower, salti 76,8%) |
 | 5 | 2026-12-12 | Sab | Tip | Dynamic Range (DR100/200/400) | — | — | pubblicato (carosello) |
-| 6 | 2026-12-13 | Dom | Reel | Sunlit Noir | Monochrome (ricetta B&N di Walter) | clip X-T5 e X100VI + 4 foto (reel_split2.py) | pubblicato, v2 (insight da leggere: salti, obiettivo < 70%) |
+| 6 | 2026-12-13 | Dom | Reel | Sunlit Noir | Monochrome (ricetta B&N di Walter) | clip X-T5 e X100VI + 4 foto (reel_split2.py) | pubblicato, v2 (362 visualizzazioni, 98% non follower, salti 67,6%, visione media 3 s, 0 follow) |
 | 7 | 2026-12-14 | Lun | Prima/dopo | Teal Drama | Classic Neg. | DSCF2323 | annullato (12/12: si passa ai soli Reel) |
-| 8 | 2026-12-15 | Mar | Reel | Roma "SimForge sul campo" | — | San Pietro, registrazione schermo (reel_field.py) | in calendario: pubblicare a mano alle 18:30; promemoria 18:15 |
+| 8 | 2026-12-15 | Mar | Reel | Roma "SimForge sul campo" | — | San Pietro, registrazione schermo (reel_field.py) | pubblicato (73 visualizzazioni in 18 h, salti 77,2%, visione media 3 s, 0 follow) |
 | 9 | 2026-12-17 | Gio | Reel | Tungsten Blues | Eterna | DSCF4286 (fontana del Nettuno) | in calendario, v2: rifare la bozza IG, pubblicare a mano alle 18:30; promemoria 18:15 |
 | 10 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | annullato (12/12: si passa ai soli Reel) |
 | 11 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | annullato (12/12: si passa ai soli Reel) |

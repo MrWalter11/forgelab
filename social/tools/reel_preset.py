@@ -39,10 +39,15 @@ def text_sh(im, xy, s, font, fill, alpha=255, anchor='mt', shadow=190):
     d.text(xy, s, font=font, fill=fill+(alpha,), anchor=anchor); im.alpha_composite(lay)
 def flash(im, f, k=3):
     if f < k: im.alpha_composite(Image.new('RGBA', (W, H), (255,255,255,int(90*(1-f/k)))))
+# correzione colore del solo video iPhone (chiesta da Walter il 16/12/2026) per avvicinarlo alle foto: meno contrasto e saturazione,
+# neri sollevati, luci calde. Le foto non si toccano. RP_GRADE=0 per il video originale.
+GRADE = ("eq=contrast=0.86:saturation=0.75:brightness=0.01,"
+         "colorbalance=rs=-0.02:bs=0.05:rm=0.05:gm=0.02:bm=-0.05:rh=0.06:gh=0.03:bh=-0.07,"
+         "curves=all='0/0.06 0.5/0.5 1/0.96',") if os.environ.get('RP_GRADE', '1') != '0' else ''
 def clip(start, n, speed):
     # legge n fotogrammi in uscita a partire da start, accelerati di 'speed'; 720x1280 -> 1080x1920
     raw = subprocess.run(['ffmpeg','-v','error','-ss',str(start),'-i',f'{IN}/clip.mov','-an','-vf',
-        f'setpts=PTS/{speed},fps={FPS},scale={W}:{H}:flags=lanczos','-frames:v',str(n),'-f','rawvideo','-pix_fmt','rgb24','-'],
+        f'{GRADE}setpts=PTS/{speed},fps={FPS},scale={W}:{H}:flags=lanczos','-frames:v',str(n),'-f','rawvideo','-pix_fmt','rgb24','-'],
         capture_output=True, check=True).stdout
     return [Image.fromarray(a) for a in np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)]
 P = {}; CA = []; CF = []

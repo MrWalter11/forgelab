@@ -84,7 +84,7 @@ NE = 36
 def sE(f):
     im = fit(P['v3'], W, H, 1.0 + 0.05*f/NE); flash(im, f); return im
 
-# F · clip mentre regola i cursori (niente nome sullo schermo)
+# F · clip mentre scrive "Buon Natale" sul telefono (voluto da Walter)
 NF = 39
 def sF(f):
     im = fit(CF[min(f, len(CF)-1)], W, H, 1.06); flash(im, f); return im
@@ -145,7 +145,7 @@ if __name__ == '__main__':
     for k in ('v1', 'v2', 'v3', 'h1', 'h2', 'h3'): P[k] = Image.open(f'{IN}/{k}.jpg').convert('RGB')
     mode = sys.argv[1]
     if mode == 'cover': cover(); sys.exit()
-    CA.extend(clip(2.0, NA, 2.5)); CF.extend(clip(29.0, NF, 1.6))
+    CA.extend(clip(2.0, NA, 2.5)); CF.extend(clip(42.6, NF, 1.6))
     print('clip', len(CA), len(CF), 'durata', round(sum(n for *_, n in SCENES)/FPS, 2), 's')
     if mode == 'stills':
         LAST = sF(NF-1)

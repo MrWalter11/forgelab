@@ -11,7 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); BRAND = os.path.join(HERE, '.
 MONT = os.environ.get('RP_MONT', '/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf')
 INTER_B, INTER_R = '/usr/share/fonts/opentype/inter/Inter-Bold.otf', '/usr/share/fonts/opentype/inter/Inter-Regular.otf'
 OR, TX, MUT, BG = (244,160,12), (242,237,228), (154,147,137), (17,17,17)
-NAME = os.environ.get('RP_NAME', 'BUON NATALE'); SLUG = os.environ.get('RP_SLUG', 'preset-telefono')
+NAME = os.environ.get('RP_NAME', 'GOLD HOUR'); SLUG = os.environ.get('RP_SLUG', 'gold-hour')
 # solo i valori leggibili con certezza nel video; gli altri vanno confermati da Walter
 ROWS = [('Film simulation', 'PRO Neg. Std'), ('Dynamic range', 'DR200'), ('White balance', 'Daylight'),
         ('Color Chrome Effect', 'Strong'), ('Color Chrome FX Blue', 'Weak'), ('Grain', 'Off')]
@@ -84,7 +84,7 @@ NE = 36
 def sE(f):
     im = fit(P['v3'], W, H, 1.0 + 0.05*f/NE); flash(im, f); return im
 
-# F · clip mentre scrive il nome della ricetta
+# F · clip mentre regola i cursori (niente nome sullo schermo)
 NF = 39
 def sF(f):
     im = fit(CF[min(f, len(CF)-1)], W, H, 1.06); flash(im, f); return im
@@ -145,7 +145,7 @@ if __name__ == '__main__':
     for k in ('v1', 'v2', 'v3', 'h1', 'h2', 'h3'): P[k] = Image.open(f'{IN}/{k}.jpg').convert('RGB')
     mode = sys.argv[1]
     if mode == 'cover': cover(); sys.exit()
-    CA.extend(clip(2.0, NA, 2.5)); CF.extend(clip(42.6, NF, 1.6))
+    CA.extend(clip(2.0, NA, 2.5)); CF.extend(clip(29.0, NF, 1.6))
     print('clip', len(CA), len(CF), 'durata', round(sum(n for *_, n in SCENES)/FPS, 2), 's')
     if mode == 'stills':
         LAST = sF(NF-1)

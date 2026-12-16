@@ -23,7 +23,7 @@ Hashtag: massimo 5 per post e Reel (limite di Instagram da dicembre 2025).
 | 9 | 2026-12-17 | Gio | Reel | Tungsten Blues | Eterna | DSCF4286 (fontana del Nettuno) | in calendario, v2: rifare la bozza IG, pubblicare a mano alle 18:30; promemoria 18:15 |
 | 10 | 2026-12-18 | Ven | Tip | Spostamento del bilanciamento del bianco | — | — | annullato (12/12: si passa ai soli Reel) |
 | 11 | 2026-12-20 | Dom | Prima/dopo | Tuscan Dust | Nostalgic Neg. | DSCF4391 | annullato (12/12: si passa ai soli Reel) |
-| 12 | 2026-12-19 (proposta) | Sab | Reel | "Buon Natale": ricetta creata sul telefono in SimForge | PRO Neg. Std | clip iPhone (Walter crea la ricetta) + IMG_9369–9374 (reel_preset.py) | bozza: in attesa dell'ok di Walter e dei valori completi della ricetta |
+| 12 | 2026-12-19 (proposta) | Sab | Reel | "Gold Hour": ricetta creata sul telefono in SimForge | PRO Neg. Std | clip iPhone (Walter crea la ricetta) + IMG_9369–9374 (reel_preset.py) | bozza: in attesa dell'ok di Walter e dei valori completi della ricetta |
 
 Dopo il 17/12: calendario da decidere, solo Reel (un'uscita ogni 2 giorni alle 18:30).
 

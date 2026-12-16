@@ -12,9 +12,11 @@ MONT = os.environ.get('RP_MONT', '/usr/share/fonts/truetype/google-fonts/ofl/mon
 INTER_B, INTER_R = '/usr/share/fonts/opentype/inter/Inter-Bold.otf', '/usr/share/fonts/opentype/inter/Inter-Regular.otf'
 OR, TX, MUT, BG = (244,160,12), (242,237,228), (154,147,137), (17,17,17)
 NAME = os.environ.get('RP_NAME', 'GOLD HOUR'); SLUG = os.environ.get('RP_SLUG', 'gold-hour')
-# solo i valori leggibili con certezza nel video; gli altri vanno confermati da Walter
-ROWS = [('Film simulation', 'PRO Neg. Std'), ('Dynamic range', 'DR200'), ('White balance', 'Daylight'),
-        ('Color Chrome Effect', 'Strong'), ('Color Chrome FX Blue', 'Weak'), ('Grain', 'Off')]
+# ricetta mandata da Walter il 16/12/2026 (in SimForge si chiama "Red sunset"; nel Reel "Gold Hour", scelto da Walter)
+ROWS = [('Film simulation', 'PRO Neg. Std'), ('Dynamic range', 'DR200'), ('White balance', 'Daylight · R+3 B−4'),
+        ('Highlight', '−1.5'), ('Shadow', '+1'), ('Color', '+1'),
+        ('Sharpness · NR · Clarity', '+2 · −1 · +1'), ('Color Chrome Effect', 'Strong'), ('Color Chrome FX Blue', 'Weak'),
+        ('Grain', 'Off'), ('ISO', 'Auto, up to 6400')]
 
 def mont(sz):
     f = ImageFont.truetype(MONT, sz); f.set_variation_by_name('ExtraBold'); return f
@@ -98,7 +100,7 @@ def card(f):
     a = int(255*ease_out(f/8))
     d.text((110, 270), 'SIMFORGE RECIPE', font=inter(34), fill=OR+(a,))
     d.text((110, 325), NAME, font=mont(104), fill=TX+(a,))
-    y0, rh = 520, 80
+    y0, rh = 510, 70
     for i, (k, v) in enumerate(ROWS):
         st = 6 + i*3
         if f < st: continue
@@ -106,8 +108,6 @@ def card(f):
         d.text((110, y), k, font=inter(34, False), fill=MUT+(al,))
         d.text((W-110, y), v, font=inter(34), fill=TX+(al,), anchor='ra')
         d.line((110, y+rh-18, W-110, y+rh-18), fill=(42,40,38,al), width=2)
-    if f >= 30:
-        c = int(255*ease_out((f-30)/8)); d.text((110, y0 + len(ROWS)*rh + 20), 'Full recipe in the caption.', font=inter(34, False), fill=OR+(c,))
     if f >= 45:
         c = ease_out((f-45)/10); lg = LOGO.copy(); lg.putalpha(lg.getchannel('A').point(lambda v: int(v*c)))
         im.alpha_composite(lg, (W//2 - lg.width//2, 1380))
